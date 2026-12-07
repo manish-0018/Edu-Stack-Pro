@@ -154,9 +154,9 @@ const Register = () => {
           <div className="mx-auto w-12 h-12 rounded-2xl bg-gradient-to-r from-sky-600 via-blue-600 to-indigo-700 flex items-center justify-center text-white font-rajdhani font-black text-3xl shadow-lg shadow-sky-500/30 ring-1 ring-sky-400/40 mb-3">
             E
           </div>
-          <h1 className="text-2xl font-black text-white tracking-wider flex items-center justify-center gap-2.5 font-rajdhani uppercase">
+          <h1 className="text-2xl font-black text-white tracking-wider flex items-center justify-center gap-2 font-rajdhani uppercase">
             <span>Join Edu<span className="text-sky-400">Stack</span></span>
-            <span className="w-8 h-8 rounded-full flex items-center justify-center text-[10px] font-black uppercase tracking-wider bg-sky-500 text-slate-950 shadow-[0_0_12px_#0ea5e9] shrink-0">PRO</span>
+            <span className="px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-widest rounded-full bg-sky-500/15 text-sky-400 border border-sky-500/30">PRO</span>
           </h1>
         </div>
 
