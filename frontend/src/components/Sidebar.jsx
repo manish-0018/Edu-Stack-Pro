@@ -108,12 +108,9 @@ const Sidebar = ({ sidebarOpen, setSidebarOpen }) => {
                 E
               </div>
               <div className="flex flex-col">
-                <div className="flex items-center gap-2 leading-none">
+                <div className="flex items-center leading-none">
                   <span className="font-rajdhani font-black text-2xl uppercase tracking-wider text-slate-900 dark:text-white">
-                    Edu<span className="text-sky-500 dark:text-sky-400">Stack</span>
-                  </span>
-                  <span className="px-2 py-0.5 text-[10px] font-bold uppercase tracking-widest rounded-full bg-sky-500/15 text-sky-600 dark:text-sky-400 border border-sky-500/30">
-                    PRO
+                    Edu<span className="text-sky-500 dark:text-sky-400">Stack</span> Pro
                   </span>
                 </div>
                 {user?.College?.name && (
