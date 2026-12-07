@@ -112,7 +112,7 @@ const Sidebar = ({ sidebarOpen, setSidebarOpen }) => {
                   <span className="font-rajdhani font-black text-2xl uppercase tracking-wider text-slate-900 dark:text-white">
                     Edu<span className="text-sky-500 dark:text-sky-400">Stack</span>
                   </span>
-                  <span className="px-2 py-0.5 text-[10px] font-black uppercase tracking-widest rounded bg-sky-500 text-slate-950 shadow-[0_0_10px_#0ea5e9]">
+                  <span className="w-7 h-7 rounded-full flex items-center justify-center text-[9px] font-black uppercase tracking-wider bg-sky-500 text-slate-950 shadow-[0_0_10px_#0ea5e9] shrink-0">
                     PRO
                   </span>
                 </div>

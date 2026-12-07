@@ -146,21 +146,18 @@ const Register = () => {
       <div className="fixed -top-40 -left-40 w-96 h-96 bg-indigo-600/[0.08] rounded-full blur-3xl pointer-events-none" />
       <div className="fixed -bottom-40 -right-40 w-96 h-96 bg-purple-600/[0.08] rounded-full blur-3xl pointer-events-none" />
 
-      {/* Clean Static Card */}
-      <div className="w-full max-w-lg bg-[#111726] border border-white/[0.08] rounded-3xl p-6 sm:p-8 shadow-2xl relative z-10">
+      {/* Clean Static Card with Smooth Hover */}
+      <div className="w-full max-w-lg bg-[#111726] hover:bg-[#141c2f] border border-white/[0.08] hover:border-sky-500/40 rounded-3xl p-6 sm:p-8 shadow-2xl hover:shadow-[0_0_45px_rgba(14,165,233,0.18)] hover:ring-1 hover:ring-sky-500/20 transition-all duration-300 relative z-10">
         
         {/* Brand Header */}
         <div className="text-center mb-6">
           <div className="mx-auto w-12 h-12 rounded-2xl bg-gradient-to-r from-sky-600 via-blue-600 to-indigo-700 flex items-center justify-center text-white font-rajdhani font-black text-3xl shadow-lg shadow-sky-500/30 ring-1 ring-sky-400/40 mb-3">
             E
           </div>
-          <h1 className="text-2xl font-black text-white tracking-wider flex items-center justify-center gap-2 font-rajdhani uppercase">
+          <h1 className="text-2xl font-black text-white tracking-wider flex items-center justify-center gap-2.5 font-rajdhani uppercase">
             <span>Join Edu<span className="text-sky-400">Stack</span></span>
-            <span className="px-2 py-0.5 text-[10px] font-black uppercase tracking-widest rounded bg-sky-500 text-slate-950 shadow-[0_0_10px_#0ea5e9]">PRO</span>
+            <span className="w-8 h-8 rounded-full flex items-center justify-center text-[10px] font-black uppercase tracking-wider bg-sky-500 text-slate-950 shadow-[0_0_12px_#0ea5e9] shrink-0">PRO</span>
           </h1>
-          <p className="text-xs text-slate-400 mt-1">
-            Join EduStack Pro • KIIT University Smart Campus
-          </p>
         </div>
 
         {/* Role Selector */}
@@ -229,7 +226,7 @@ const Register = () => {
                 value={formData.email}
                 onChange={(e) => setFormData({ ...formData, email: e.target.value })}
                 className="w-full pl-10 pr-4 py-2.5 bg-slate-900/60 border border-white/[0.1] rounded-xl text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all"
-                placeholder="you@kiit.ac.in"
+                placeholder="you@college.edu"
               />
             </div>
           </div>
@@ -409,7 +406,7 @@ const Register = () => {
                 <input
                   type="text"
                   required
-                  placeholder="e.g. KIIT University"
+                  placeholder="e.g. Your University / College Name"
                   className="w-full px-3.5 py-2.5 bg-slate-900/70 border border-white/[0.1] rounded-xl text-sm text-white placeholder-slate-500 focus:outline-none focus:ring-2 focus:ring-indigo-500/50 focus:border-indigo-500 transition-all"
                   value={newCollegeName}
                   onChange={(e) => setNewCollegeName(e.target.value)}
